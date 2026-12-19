@@ -1,0 +1,293 @@
+{
+  "bundle": "skills (public distribution)",
+  "created": "2026-12-15",
+  "redacted": true,
+  "redaction_note": "Pixel IDs, Cloudflare account ID, zone domains, R2 bucket/public base, worker name and local paths replaced with <PLACEHOLDER> tokens.",
+  "skill_count": 10,
+  "total_files": 35,
+  "index": {
+    "path": "INDEX.md",
+    "bytes": 5423,
+    "sha256": "812f6f2ef4d639b16f91d22e807fb465dd4301fd742dc0da13d0e67b8fbf98b3"
+  },
+  "skills": {
+    "capcut-playbooks": {
+      "name": "capcut-playbooks",
+      "description": "Use when the user asks what Cue can do with CapCut or needs workflows for transcripts and captions, cutout and backgrounds, short-video editing, batch production, templates, delivery, draft recovery, or CapCut guidance. Routes each workflow by required durable state among speech-to-text and deterministic media processing, in-app video tools, CapCut Web in My Browser, and CapCut Desktop through Computer Use.",
+      "file_count": 7,
+      "total_bytes": 24088,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 5535,
+          "sha256": "64d07666293c70aa4ae5acdbdf4842f4f2474da83aa1c5a6c33a11008496a227"
+        },
+        {
+          "path": "formats/desktop_runtime.md",
+          "bytes": 2513,
+          "sha256": "283d0583ee073351d8cadc10e0554ad58a4740bad85c5c5839599d1227791eed"
+        },
+        {
+          "path": "formats/route-contract.md",
+          "bytes": 1911,
+          "sha256": "58295077ce6509f7ac81e24fed6b5c6fbde7923532ae6c31c628f0ea0a57bad1"
+        },
+        {
+          "path": "formats/verification-manifest.md",
+          "bytes": 1473,
+          "sha256": "ef36fcb1ec0e75d29a55402be1a49d5f278831037dfc71ab84928f89cf5d4797"
+        },
+        {
+          "path": "references/guidance.md",
+          "bytes": 2558,
+          "sha256": "c8b542b8fda9f91614759a6404b529dbe7d07ce190b77763de24ad8c9b7ff54c"
+        },
+        {
+          "path": "references/one-click.md",
+          "bytes": 4376,
+          "sha256": "91e99e7dafd0ac0d2b27ba849e37d564540539306ca0333227e9be3d68ba2ba4"
+        },
+        {
+          "path": "references/production.md",
+          "bytes": 5722,
+          "sha256": "396b38de3b4694f73900919e225cd8f8c05a39d0f9a4d98914125afd30fc842c"
+        }
+      ]
+    },
+    "clipify": {
+      "name": "clipify",
+      "description": "Find compelling moments in a video — funny dialogue OR repeated impact actions like axe chops, hits, throws, drumbeats — cut them as standalone clips, optionally reformat 16:9 ↔ 9:16, time-warp pans for tighter reveals, and burn opus-style word-by-word captions. Use when the user mentions \"clipify,\" \"cut clips from this video,\" \"make shorts from this,\" \"find funny moments,\" \"action montage,\" \"cut on each chop/hit/punch,\" \"reframe to 9:16,\" \"vertical clips,\" or pastes a video file path and wants social-ready cuts.",
+      "file_count": 7,
+      "total_bytes": 25743,
+      "executable": [
+        "scripts/analyze.py",
+        "scripts/audio_align.py",
+        "scripts/build_ass.py",
+        "scripts/build_pan.py",
+        "scripts/detect_transients.py"
+      ],
+      "files": [
+        {
+          "path": "LICENSE",
+          "bytes": 1075,
+          "sha256": "88dfd04b58f02e03b257749e96f87bd799598c23de4fa83e3d164a6c2fedfe9f"
+        },
+        {
+          "path": "SKILL.md",
+          "bytes": 14477,
+          "sha256": "bbec4317302c8fb881e8bfecdb039f05c752cf754b6cfa5b2815afd6a3941e71"
+        },
+        {
+          "path": "scripts/analyze.py",
+          "bytes": 2236,
+          "sha256": "ab7cb93c75f6acc76d16366388631b45e026681fec4a47203e4059cfec80839d"
+        },
+        {
+          "path": "scripts/audio_align.py",
+          "bytes": 951,
+          "sha256": "993bda6388817963391e0220b8b3159be418bb58ff5be76b5cafaed588c1b1ef"
+        },
+        {
+          "path": "scripts/build_ass.py",
+          "bytes": 2699,
+          "sha256": "c3b3f0e28313c605af9f2298df4c775994d4f6df0dfb114e255a8aee98bd9cf2"
+        },
+        {
+          "path": "scripts/build_pan.py",
+          "bytes": 524,
+          "sha256": "9aa0b1649b26907dbd2359c72c1abb363df2787bee9c72a909db02727269bb0a"
+        },
+        {
+          "path": "scripts/detect_transients.py",
+          "bytes": 3781,
+          "sha256": "d2c81d0a6b0d92a527110e5d83ad1f1e73f7d5ba359ed863ab3545ed05ef02ee"
+        }
+      ]
+    },
+    "cut-the-curve": {
+      "name": "cut-the-curve",
+      "description": "The technique catalog: five velocity-matched SEAMS (zoom-through, INVERSE zoom-through, cut-the-curve, waterfall cut, rack-focus blur-cut) plus the two in-scene techniques — waterfall ENTRY (staggered arrival cascades for title cards / segment openers) and the nudge curve (slow-fast-slow three-phase group slides). Covers partial-travel (~12% of frame) velocity matching via mirrored power4 eases, the Z scale-sign rule, size-scaled blur (10px text / 18-20px full-frame), word-by-word staggered cuts, cascade pacing by element weight, and the 10/65/25 slide ratio. Read before authoring any transition, text-beat handoff, kinetic text entry, or group reposition. [depth, zoom, inverse-zoom, scale-sign, mirrored-zoom, rack-focus, pacing, velocity, cut-the-curve, waterfall, stagger, cascade, kinetic-text, title-card, segment-opener, nudge, slide, easing, group-motion, z-depth, motion-graphics, cinematic, transition, blur, directional-continuity]",
+      "file_count": 2,
+      "total_bytes": 29171,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 19101,
+          "sha256": "0abc9eef234c33545bd79455143f7d000f787f5a2a247293dd786900c8164503"
+        },
+        {
+          "path": "examples/gsap-implementation.md",
+          "bytes": 10070,
+          "sha256": "c5e523bf1404eff2ffe903bc756006fd21894e1f6c10e630485afc570a2ad72b"
+        }
+      ]
+    },
+    "fb-ad-copy-suite": {
+      "name": "fb-ad-copy-suite",
+      "description": "Load this skill whenever the user asks to produce, rewrite, batch, or localize Facebook/Instagram ad copy 三件套 (题目/正文/描述), video subtitle hooks (字幕钩子), or video prompts for the photo-animation product (照片变成会动的视频). Covers targeting 北美+欧洲 male 25-65, compliance pre-check, fancy-font/case/emoji discipline, and the exact delivery format. Triggers: 出文案, 出三件套, 出钩子, 出素材提示词, 出欧洲版/北美版, 出组.",
+      "file_count": 5,
+      "total_bytes": 12940,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 4335,
+          "sha256": "97b6b11f603ca82fcda0821a234dfb8ec63f17c52b67a3f8b0a6de60bf3533e5"
+        },
+        {
+          "path": "checklist.md",
+          "bytes": 1203,
+          "sha256": "61eee1f8fac10c99d24cb2bf7c2c37e5990f2510a739ef8dd56394f8c4ba1e82"
+        },
+        {
+          "path": "hooks-library.md",
+          "bytes": 2652,
+          "sha256": "34b6a4f661188fd1bed9e54093ac1bb5db566b717f6cc7666fcc4a713cd517e4"
+        },
+        {
+          "path": "references/effects-spec.md",
+          "bytes": 3087,
+          "sha256": "9fe862b1e1ed2a46cdfc7a5b30a18bb6dfb61f3662cf7f49b26f4228aabfd5cc"
+        },
+        {
+          "path": "video-prompts.md",
+          "bytes": 1663,
+          "sha256": "79cf0fed9d23b63321fb06766bbba17e19cc283b09f73a08d8ab6201e327b147"
+        }
+      ]
+    },
+    "github-gem-seeker": {
+      "name": "github-gem-seeker",
+      "description": "Search GitHub for battle-tested solutions instead of reinventing the wheel. Use when the user's problem is universal enough that open source developers have probably solved it already—especially for: format conversion (video/audio/image/document), media downloading, file manipulation, web scraping/archiving, automation scripts, and CLI tools. Prefer this skill over writing custom code for well-trodden problems.",
+      "file_count": 1,
+      "total_bytes": 4152,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 4152,
+          "sha256": "8969ec38fef6d3455df02bc234e02535c58e444edc4db3bc48f23ecd3fb936fe"
+        }
+      ]
+    },
+    "landing-page-variants": {
+      "name": "landing-page-variants",
+      "description": "Build per-ad landing-page variants without touching the origin site: a Cloudflare Worker reads utm_content from the ad link and rewrites the hero in place (background video, hook copy, CTA text) so each creative lands on a matching first screen. Use when the user wants ad-matched first screens, per-UTM hero swaps, or a Worker-based A/B hero without an A/B tool or origin deploy. Includes worker templates and R2/deploy scripts.",
+      "file_count": 5,
+      "total_bytes": 25997,
+      "executable": [
+        "templates/r2_upload.py",
+        "templates/worker_deploy.py"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 8031,
+          "sha256": "f9ba05347b0ae377ee10ebcdca70f47a545b939a0174427d55cc7576bfac0c2c"
+        },
+        {
+          "path": "templates/r2_upload.py",
+          "bytes": 1569,
+          "sha256": "52a52efa9d16e0414b5ce1c43534769f5e5da79a958d518deb3fb8708f2740a6"
+        },
+        {
+          "path": "templates/worker-fast-bg.js",
+          "bytes": 6282,
+          "sha256": "10c7ceb888fcaa94ee6b19791eac0094f4d661558b49c25b0c1571f87688336b"
+        },
+        {
+          "path": "templates/worker.js",
+          "bytes": 7907,
+          "sha256": "e96d1f76707d260556c350ec618f7cd6206da4990b4d70bc56c5ab3330ca569d"
+        },
+        {
+          "path": "templates/worker_deploy.py",
+          "bytes": 2208,
+          "sha256": "c8dd529367ef235ee4ba78c1f37ae5ba261b009c45de46754f5c9f9ab2754d9e"
+        }
+      ]
+    },
+    "muapi-ugc-video-factory": {
+      "name": "muapi-ugc-video-factory",
+      "description": "Turn a person photo + a product photo + an optional script into a vertical 9:16 UGC-style video ad. Generates a lifestyle hero image (Nano-Banana Pro Edit), then animates it with native audio using Seedance 2.0 VIP image-to-video.",
+      "file_count": 1,
+      "total_bytes": 6678,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6678,
+          "sha256": "ce6265548456ed3a327481d43c86d954a6bcdb20c3636678a03c6e2c42d12a47"
+        }
+      ]
+    },
+    "oversized-cursor": {
+      "name": "oversized-cursor",
+      "description": "House-style oversized macOS cursor technique for HyperFrames launch videos. Load whenever a scene involves cursors or a pointer-led action, when kicking off a UI scene, when igniting a morph/transition/typing run with a click, or when a scene reads as static, dead, or stale and needs a cheap high-yield source of motion to carry the viewer's eye and segment them out of the stale state. Covers cursor size/look (incl. brand-motif cursors), the off-screen entry law, tip-targeting and the click tap, click-ignites-the-next-beat, and exit / cross-scene handoff.",
+      "file_count": 1,
+      "total_bytes": 6598,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 6598,
+          "sha256": "a7fee44865b32f7f4526bfb9cf67c0663233d29fed2524768eb54141d249a0e4"
+        }
+      ]
+    },
+    "photo-anim-ad-video": {
+      "name": "photo-anim-ad-video",
+      "description": "为「照片变成会动的视频」产品生产 Meta 广告视频素材的完整管线：从用户照片出发，图生视频产出「静止照片→活过来」的多个动作变体母片（M1-M8），合成竞品拆解版式（左上角标卡+红箭头+中下字幕钩子），混入人声流行配乐并按 -14 LUFS 归一，逐支实测交付。Use when 用户发照片要求出广告素材视频/钩子批/动作变体批，或要求按竞品样式（角标+箭头+字幕）重制视频，或给照片动画产品换配乐/换钩子/换版式重出成片。",
+      "file_count": 5,
+      "total_bytes": 14017,
+      "executable": [
+        "scripts/compose.sh",
+        "scripts/make_assets.py",
+        "scripts/verify.sh"
+      ],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 2789,
+          "sha256": "d3d55363d1df9c3f458b94a1282b2151ccd2075fcb455bf5412af2092a09ca20"
+        },
+        {
+          "path": "references/pipeline.md",
+          "bytes": 4472,
+          "sha256": "caf2121de86e6a98e91bc0cea7a616e46a51d4c1e6fa4e960b02f0c3670e30ff"
+        },
+        {
+          "path": "scripts/compose.sh",
+          "bytes": 1416,
+          "sha256": "757f323b6fe2af82e41336bc0a08fd415acfea7c359aeeb4a14fa970fe6bb40e"
+        },
+        {
+          "path": "scripts/make_assets.py",
+          "bytes": 4312,
+          "sha256": "c8114290489fd18bd94da0fc73e77c6e2584eb495af547d32415ef98e484c33f"
+        },
+        {
+          "path": "scripts/verify.sh",
+          "bytes": 1028,
+          "sha256": "be00bd94736a590a6ba28b6270c0103ad97e400d0d3511ef6024985503bae34c"
+        }
+      ]
+    },
+    "verification-before-completion": {
+      "name": "verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always",
+      "file_count": 1,
+      "total_bytes": 3646,
+      "executable": [],
+      "files": [
+        {
+          "path": "SKILL.md",
+          "bytes": 3646,
+          "sha256": "2befe7fc55bcadaa3d97dd9e8efeb633d2561c0ebe74c5a8b17c4d9e7e4520b3"
+        }
+      ]
+    }
+  }
+}
